@@ -1,0 +1,5 @@
+📝 One-paragraph summary for your notes TRIGGER ADMIN FUNCTIONALITY WITHOUT BEING ADMIN
+
+In this challenge, the /checkout endpoint existed but rejected GET requests with a 405 error. 
+Using the HTTP OPTIONS method revealed which methods were allowed, exposing that POST was permitted without authentication. 
+This indicated admin functionality protected only by HTTP method, not authorization. Sending a POST request (via PowerShell or browser fetch) successfully triggered the admin logic, demonstrating a method-based access control vulnerability.
